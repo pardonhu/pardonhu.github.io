@@ -29,7 +29,7 @@
   "portrait": "assets/images/portrait.jpg",
   "website_url": "https://pardonhu.github.io/",
   "default_language": "en",
-  "updated": "2026-11-13",
+  "updated": "2026-12-15",
   "research_interests": [
     {
       "en": "AI-enabled networking",
@@ -562,6 +562,30 @@
   "research_journey": {
     "url": "https://github.com/pardonhu/facheng-research-journey",
     "reports": [
+      {
+        "slug": "research-checklist",
+        "source": "docs/科研笔记/新对话必读.md",
+        "title": {
+          "zh": "每次开始工作前，先读这几条科研笔记",
+          "en": "Six notes to read before starting a research task"
+        }
+      },
+      {
+        "slug": "device-handoff",
+        "source": "docs/科研笔记/本人跨机交接复盘.md",
+        "title": {
+          "zh": "一次换机为什么耗掉了本该用来睡觉的时间",
+          "en": "How switching computers cost me a night’s sleep"
+        }
+      },
+      {
+        "slug": "uwb-broadcast-update",
+        "source": "docs/科研笔记/UWB广播升级复盘.md",
+        "title": {
+          "zh": "UWB 广播升级，单板成功为什么还会耽误整批",
+          "en": "Why a single-board test missed a UWB broadcast update failure"
+        }
+      },
       {
         "slug": "ai-communication",
         "source": "docs/AI 平时就该怎样说人话.md",
