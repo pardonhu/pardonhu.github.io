@@ -566,8 +566,25 @@
         "slug": "research-checklist",
         "source": "docs/科研笔记/新对话必读.md",
         "title": {
-          "zh": "每次开始工作前，先读这几条科研笔记",
-          "en": "Six notes to read before starting a research task"
+          "zh": "开工必读与分类索引 · 表达、科研思维、论文、组会和实验",
+          "en": "Before starting research: clear explanations, sound judgment and practical guides"
+        }
+      },
+      {
+        "slug": "ai-communication",
+        "source": "docs/AI 平时就该怎样说人话.md",
+        "end_before": "示例：平均编码长度为什么比信息熵多",
+        "title": {
+          "zh": "AI 平时就该怎样说人话",
+          "en": "How AI should explain ideas in everyday conversation"
+        }
+      },
+      {
+        "slug": "research-judgment",
+        "source": "如何评价一份工作.md",
+        "title": {
+          "zh": "如何评价一份科研工作",
+          "en": "How to evaluate a research contribution"
         }
       },
       {
@@ -584,15 +601,6 @@
         "title": {
           "zh": "UWB 广播升级，单板成功为什么还会耽误整批",
           "en": "Why a single-board test missed a UWB broadcast update failure"
-        }
-      },
-      {
-        "slug": "ai-communication",
-        "source": "docs/AI 平时就该怎样说人话.md",
-        "end_before": "示例：平均编码长度为什么比信息熵多",
-        "title": {
-          "zh": "AI 平时就该怎样说人话",
-          "en": "How AI should explain ideas in everyday conversation"
         }
       },
       {
